@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=GrowthTrendsTest
+comment0.text=\r\n\ The\ test\ class\ GrowthTrendsTest.\r\n\r\n\ @author\ \ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=void\ testNormalCase1()
+comment2.params=
+comment2.target=void\ testNormalCase2()
+comment3.params=
+comment3.target=void\ testNormalCase3()
+comment4.params=
+comment4.target=void\ testEmptyArray()
+comment5.params=
+comment5.target=void\ testOneNumber()
+comment6.params=
+comment6.target=void\ testAllNegatives()
+numComments=7

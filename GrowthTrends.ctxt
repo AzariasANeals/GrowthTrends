@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=GrowthTrends
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ squaredGrowth\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=growthPercentages
+comment1.target=int[]\ squaredGrowth(int[])
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+comment2.text=\r\n\ \ Squaring\ ->\ O(1)\r\n\ \ Comparison\ ->\ O(1)\r\n\ \ Assignment\ ->\ O(1)\r\n\ \ Pointer\ update\ ->\ O(1)\r\n\ \ \r\nTime\:\ \ \ O(n)\ \r\n\ \r\nSpace\:\ \ O(n)\r\n
+numComments=3
